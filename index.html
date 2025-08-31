@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Project</title>
+    <style>
+        .button {
+            border: none;
+            color: white;
+            text-align: center;
+            font-size: 16px;
+        }
+        .btn-red {background-color: red;}
+        .btn-green {background-color: green;}
+        .btn-blue {background-color: blue;}
+
+    </style>
+</head>
+<body>
+    <center>
+        <h1 id="color">Color</h1>
+        <button class="button btn-red" onclick="red()">RED</button>
+        <button class="button btn-green" onclick="green()">GREEN</button>
+        <button class="button btn-blue" onclick="blue()">BLUE</button>
+    </center>
+
+    <script>
+
+        function red() {
+            const H1Text = document.getElementById('color');
+            H1Text.style.color = 'red';
+        }
+
+        function green() {
+            const H1Text = document.getElementById('color');
+            H1Text.style.color = 'green';
+        }
+
+        function blue() {
+            const H1Text = document.getElementById('color');
+            H1Text.style.color = 'blue';
+        }
+
+    </script>
+</body>
+</html>
